@@ -5,49 +5,6 @@
    Copy from the first "ANTIGONE" speech to the final speech.
    Each line here becomes one numbered line on the site. */
 window.PLAY_TEXT = `
-PASTE THE PLAY HERE
-`;<BASE HREF="http://classics.mit.edu/Sophocles/antigone.pl.txt"><table border=1 width=100%><tr><td><table border=1 bgcolor=#ffffff cellpadding=10 cellspacing=0 width=100% color=#ffffff><tr><td><font face=arial,sans-serif color=black size=-1>This is <b><font color=#0039b6>G</font><font color=#c41200>o</font><font color=#f3c518>o</font><font color=#0039b6>g</font><font color=#30a72f>l</font><font color=#c41200>e</font></b>'s <a href="http://www.google.com/intl/en_extra/help/features.html#cached">cache</a> of <A HREF="http://classics.mit.edu/Sophocles/antigone.pl.txt"><font color=blue>classics.mit.edu/Sophocles/antigone.pl.txt</font></a>.<br>
-<b><font color=#0039b6>G</font><font color=#c41200>o</font><font color=#f3c518>o</font><font color=#0039b6>g</font><font color=#30a72f>l</font><font color=#c41200>e</font></b>'s cache is the snapshot that we took of the page as we crawled the web.<br>
-The page may have changed since that time.  Click here for the <A HREF="http://classics.mit.edu/Sophocles/antigone.pl.txt"><font color=blue>current page</font></a> without highlighting.</font><br><br><center><font size=-2 color=black><i>Google is not affiliated with the authors of this page nor responsible for its content.</i></font></center></td></tr></table></td></tr></table><hr>
-<html><body><pre>
-Provided by The Internet Classics Archive.
-See bottom for copyright. Available online at
-    http://classics.mit.edu//Sophocles/antigone.html
-
-Antigone
-By Sophocles
-
-
-Translated by R. C. Jebb
-
-----------------------------------------------------------------------
-
-Dramatis Personae
-
-daughters of Oedipus:
-ANTIGONE
-ISMENE
-CREON, King of Thebes
-EURYDICE, his wife
-HAEMON, his son
-TEIRESIAS, the blind prophet
-GUARD, set to watch the corpse of Polyneices
-FIRST MESSENGER
-SECOND MESSENGER, from the house
-CHORUS OF THEBAN ELDERS
-
-----------------------------------------------------------------------
-
-The same as in Oedipus the King, an open space before the royal palace,
-once that of Oedipus, at Thebes. The backscene represents the front
-of the palace, with three doors, of which the central and largest
-is the principal entrance into the house. The time is at daybreak
-on the morning after the fall of the two brothers, Eteocles and Polyneices,
-and the flight of the defeated Argives. ANTIGONE calls ISMENE forth
-from the palace, in order to speak to her alone.
-
-----------------------------------------------------------------------
-
 ANTIGONE Ismene, sister, mine own dear sister, knowest thou what
 ill there is, of all bequeathed by Oedipus, that Zeus fulfils not
 for us twain while we live? Nothing painful is there, nothing fraught
@@ -1508,6 +1465,8 @@ the gods must be inviolate. Great words of prideful men are ever punished
 with great blows, and, in old age, teach the chastened to be wise.
 
 THE END
+   
+`;
 
 ----------------------------------------------------------------------
 
